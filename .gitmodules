@@ -1,0 +1,12 @@
+[submodule "website"]
+	path = website
+	url = https://github.com/Guenola-SAHUT/website.git
+	branch = main
+[submodule "identite"]
+	path = identite
+	url = https://github.com/Guenola-SAHUT/identite.git
+	branch = main
+[submodule "oeuvres"]
+	path = oeuvres
+	url = https://github.com/Guenola-SAHUT/oeuvres.git
+	branch = main
