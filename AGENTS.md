@@ -9,6 +9,7 @@ This is the **workspace** of Guénola SAHUT (guenola-sahut.fr), a French painter
 | `website/` | Guenola-SAHUT/website | The website: Astro, GitHub Pages. Replaces the former Odoo website |
 | `identite/` | Guenola-SAHUT/identite | Visual identity: logo, palette, cards, invitations, flyers, and the scripts that generate them |
 | `oeuvres/` | Guenola-SAHUT/oeuvres | Catalogue of the artwork: metadata, declarative photograph corrections, web images |
+| `formulaire/` | Guenola-SAHUT/formulaire | Contact form service and SMTP delivery |
 
 The original photographs, scans and documents are in `/home/alix_anneraud/Documents/Guénola SAHUT` (13 GB), outside every repository.
 

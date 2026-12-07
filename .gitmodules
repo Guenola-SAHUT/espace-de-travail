@@ -10,3 +10,7 @@
 	path = oeuvres
 	url = https://github.com/Guenola-SAHUT/oeuvres.git
 	branch = main
+[submodule "formulaire"]
+	path = formulaire
+	url = https://github.com/Guenola-SAHUT/formulaire.git
+	branch = main

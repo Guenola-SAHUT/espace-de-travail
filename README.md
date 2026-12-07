@@ -7,6 +7,7 @@ Workspace of [Guénola SAHUT](https://www.guenola-sahut.fr/), painter: every rep
 | `website/` | [Guenola-SAHUT/website](https://github.com/Guenola-SAHUT/website) | Website (Astro, GitHub Pages) |
 | `identite/` | [Guenola-SAHUT/identite](https://github.com/Guenola-SAHUT/identite) | Visual identity: logo, palette, business cards, invitations, workshop flyers |
 | `oeuvres/` | [Guenola-SAHUT/oeuvres](https://github.com/Guenola-SAHUT/oeuvres) | Catalogue of the artwork: metadata, photograph corrections, web images |
+| `formulaire/` | [Guenola-SAHUT/formulaire](https://github.com/Guenola-SAHUT/formulaire) | Contact form service and SMTP delivery |
 
 ## Get started
 

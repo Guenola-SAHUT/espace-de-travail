@@ -1,5 +1,4 @@
-# Weekly pull request moving the submodules to the latest commit of their main branch, so the
-# workspace follows website, identite and oeuvres.
+# Update all submodules to the latest commit of their main branch once a week.
 version: 2
 updates:
   - package-ecosystem: gitsubmodule
